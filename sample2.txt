@@ -1,0 +1,2 @@
+HTML structures a web page.
+CSS styles a web page.

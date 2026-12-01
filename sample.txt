@@ -1,0 +1,3 @@
+JavaScript is a programming language.
+JavaScript can create interactive websites.
+Students can use JavaScript to read files.
